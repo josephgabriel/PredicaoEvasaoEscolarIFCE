@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predição de Evasão Escolar</title>
+</head>
+<body>
+    <h1>Predição de Evasão Escolar</h1>
+    <form action="/prever" method="post">
+        <label>Idade:</label>
+        <input type="number" name="idade" required><br><br>
+
+        <label>Faltas:</label>
+        <input type="number" name="faltas" required><br><br>
+
+        <label>Nota Média:</label>
+        <input type="number" step="0.01" name="nota_media" required><br><br>
+
+        <input type="submit" value="Prever">
+    </form>
+</body>
+</html>
